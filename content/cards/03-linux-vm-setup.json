@@ -1,0 +1,7 @@
+[
+  {"id":"m03-c01","q":"What hypervisor is used to set up the Linux VM?","a":"VirtualBox"},
+  {"id":"m03-c02","q":"Which Linux distribution is installed in the VM?","a":"Ubuntu (desktop, arm64 ISO)"},
+  {"id":"m03-c03","q":"What file do you download to install Ubuntu?","a":"An .iso image (ubuntu-26.04.1-desktop-arm64.iso)"},
+  {"id":"m03-c04","q":"What are the steps to set up a Linux VM?","a":"Install VirtualBox → download the Ubuntu ISO → install Ubuntu in VirtualBox → configure settings"},
+  {"id":"m03-c05","q":"Which important VirtualBox settings should you configure?","a":"Save the OS state on shutdown, bidirectional copy-paste, same network, file sharing"}
+]

@@ -1,0 +1,9 @@
+[
+  {"id":"m04-q01","question":"What is the root directory in Linux?","options":["/","/root","C:\\","/home"],"answer":0,"explanation":"Everything starts at /."},
+  {"id":"m04-q02","question":"Where are system settings files stored?","options":["/etc","/tmp","/home","/dev"],"answer":0,"explanation":"/etc holds system configuration files."},
+  {"id":"m04-q03","question":"Where are installed programs located?","options":["/usr and /opt","/etc and /tmp","/home and /media","/boot and /dev"],"answer":0,"explanation":"Installed programs live in /usr and /opt."},
+  {"id":"m04-q04","question":"Where would a plugged-in USB stick appear?","options":["/media or /run/media/<user>","/etc","/usr","/boot"],"answer":0,"explanation":"Removable media is mounted under /media or /run/media/<user>."},
+  {"id":"m04-q05","question":"What is in /home/arlinda?","options":["Arlinda's personal files","System settings","Installed programs","Boot files"],"answer":0,"explanation":"Each user has a personal space in /home."},
+  {"id":"m04-q06","question":"On Windows, which drive is usually the internal hard drive?","options":["C","A","B","D"],"answer":0,"explanation":"A and B are removable disks, C is the local disk, D is data."},
+  {"id":"m04-q07","question":"Which user does NOT have a space in /home?","options":["root","Every user has one","The first user","Guest users"],"answer":0,"explanation":"The root user has a separate isolated folder."}
+]

@@ -1,0 +1,13 @@
+[
+  {"id":"m04-c01","q":"How is the Linux file system structured?","a":"As a hierarchical tree"},
+  {"id":"m04-c02","q":"What is the top of the Linux file system called?","a":"The root directory /"},
+  {"id":"m04-c03","q":"Name at least 6 folders directly under /.","a":"/home, /bin, /sbin, /usr, /lib, /var, /opt, /etc, /tmp, /boot, /dev"},
+  {"id":"m04-c04","q":"How does Windows differ from Linux in root folders?","a":"Windows has multiple roots (drive letters A, B, C, D), Linux has one root /"},
+  {"id":"m04-c05","q":"On Windows, what are drives A and B traditionally?","a":"Removable disks"},
+  {"id":"m04-c06","q":"On Windows, what is drive C?","a":"The local disk (internal hard drive)"},
+  {"id":"m04-c07","q":"What is in /home/<user>?","a":"The user's personal files (Desktop, Downloads etc.)"},
+  {"id":"m04-c08","q":"Where do USB sticks and CDs show up?","a":"/run/media/<user> or /media"},
+  {"id":"m04-c09","q":"What is stored in /etc?","a":"System settings (configuration) files"},
+  {"id":"m04-c10","q":"Where are installed programs located?","a":"/usr and /opt"},
+  {"id":"m04-c11","q":"Does the root user have a folder in /home?","a":"No, the root user has a separate isolated folder"}
+]

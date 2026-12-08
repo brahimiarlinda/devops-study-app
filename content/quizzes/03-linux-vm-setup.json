@@ -1,0 +1,6 @@
+[
+  {"id":"m03-q01","question":"What is the first step of setting up the Linux VM?","options":["Install VirtualBox","Download Ubuntu","Enable copy-paste","Configure networking"],"answer":0,"explanation":"Install the hypervisor first, then download and install Ubuntu."},
+  {"id":"m03-q02","question":"What file format is the Ubuntu installer you download?","options":[".iso",".exe",".dmg",".zip"],"answer":0,"explanation":"ubuntu-26.04.1-desktop-arm64.iso"},
+  {"id":"m03-q03","question":"Which copy-paste setting should you enable between host and VM?","options":["Bidirectional","Host to guest only","Guest to host only","Disabled"],"answer":0,"explanation":"Bidirectional copy-paste lets you copy both ways."},
+  {"id":"m03-q04","question":"Which of these is NOT one of the VM setup steps in the notes?","options":["Install Docker","Save the OS state on shutdown","Share files","Use the same network"],"answer":0,"explanation":"Docker isn't part of the VM setup."}
+]
